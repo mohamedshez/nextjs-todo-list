@@ -2,7 +2,7 @@
 Inspired & Reffered by various demos online and YouTube.
 
 ## App Demo
-[Open Live Demo](https://shez.app)
+[Open Live Demo](https://todo.shez.app)
 ## Features
 
 **Task Module**
